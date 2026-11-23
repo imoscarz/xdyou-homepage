@@ -1,7 +1,7 @@
 {
   "source": {
     "repository": "BenderBlog/traintime_pda",
-    "revision": "e780e4d01ea740c979ff5c31b9db439dbc586864",
+    "revision": "98087c88207ec9c569e27ff101c64534523d3614",
     "license": "MPL-2.0",
     "files": [
       "lib/model/about_page.dart",
@@ -78,6 +78,16 @@
       "description": {
         "zh": "支持：提供彩蛋代码 / 开发：2026版本滑块验证码适配",
         "en": "Support: provide Easter egg code / Development: Development: New Slider '26"
+      }
+    },
+    {
+      "id": "setting.about_page.chiiaya",
+      "name": "ChiiAya",
+      "avatar": "https://avatars.githubusercontent.com/u/252313068",
+      "url": "https://github.com/ChiiAya",
+      "description": {
+        "zh": "开发：课程表美化",
+        "en": "Development: timetable visual improvements"
       }
     },
     {
@@ -298,6 +308,16 @@
       "description": {
         "zh": "设计：iOS 和 Android 图标 / 支持：冠名 XDYou",
         "en": "Design: iOS and Android icons / Support: titled XDYou"
+      }
+    },
+    {
+      "id": "setting.about_page.lumdust",
+      "name": "LumDust",
+      "avatar": "https://avatars.githubusercontent.com/u/330427153",
+      "url": "https://github.com/xichen778",
+      "description": {
+        "zh": "开发：校园通知查询",
+        "en": "Development: campus notice search"
       }
     },
     {
