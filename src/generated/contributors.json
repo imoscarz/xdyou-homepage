@@ -1,7 +1,7 @@
 {
   "source": {
     "repository": "BenderBlog/traintime_pda",
-    "revision": "e780e4d01ea740c979ff5c31b9db439dbc586864",
+    "revision": "7c6512d8ee44fe3a9ac86aef2bee65c9953f8f66",
     "license": "MPL-2.0",
     "files": [
       "lib/model/about_page.dart",
@@ -78,6 +78,16 @@
       "description": {
         "zh": "支持：提供彩蛋代码 / 开发：2026版本滑块验证码适配",
         "en": "Support: provide Easter egg code / Development: Development: New Slider '26"
+      }
+    },
+    {
+      "id": "setting.about_page.chiiaya",
+      "name": "ChiiAya",
+      "avatar": "https://avatars.githubusercontent.com/u/252313068",
+      "url": "https://github.com/ChiiAya",
+      "description": {
+        "zh": "开发：课程表美化",
+        "en": "Development: timetable visual improvements"
       }
     },
     {
@@ -301,6 +311,16 @@
       }
     },
     {
+      "id": "setting.about_page.lumdust",
+      "name": "LumDust",
+      "avatar": "https://avatars.githubusercontent.com/u/330427153",
+      "url": "https://github.com/xichen778",
+      "description": {
+        "zh": "开发：校园通知查询",
+        "en": "Development: campus notice search"
+      }
+    },
+    {
       "id": "setting.about_page.mrbrilliant2046",
       "name": "MrBrilliant2046",
       "avatar": "https://avatars.githubusercontent.com/u/94728421?v=4",
@@ -308,6 +328,16 @@
       "description": {
         "zh": "支持：提供网络服务使用说明文档 / 国际化：优化英语翻译",
         "en": "Support: Provided the school net user guide / Internationalization: English correction"
+      }
+    },
+    {
+      "id": "setting.about_page.muhan",
+      "name": "muhan-ad",
+      "avatar": "https://avatars.githubusercontent.com/u/244671870",
+      "url": "https://github.com/muhan-ad",
+      "description": {
+        "zh": "开发：优化课表高度，尽量完整显示全天课程",
+        "en": "Development: adapt timetable height to fit the full day"
       }
     },
     {
